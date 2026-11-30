@@ -68,13 +68,15 @@ body {
 
 .logo img {
     width: 220px;
-    height: 100px;
+    height: 150px;
     object-fit: contain;
     display: block;
     margin: 0 auto;
 
-    /* Blend white logo background with website */
-    mix-blend-mode: multiply;
+    /* Keep original logo colours visible */
+    mix-blend-mode: normal;
+    filter: none;
+    background: transparent;
 }
 
 /* COMPANY NAME */
