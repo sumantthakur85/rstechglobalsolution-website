@@ -64,8 +64,10 @@ body {
     padding: 20px;
 }
 
-.container {
-    max-width: 650px;
+.container::before,
+.container::after {
+    display: none !important;
+    content: none !important;
 }
 
 .logo {
