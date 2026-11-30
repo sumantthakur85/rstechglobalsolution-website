@@ -19,7 +19,17 @@ body {
   padding: 20px;
 }
 .container { max-width: 650px; }
-.logo { font-size: 38px; font-weight: bold; letter-spacing: 3px; }
+.logo {
+  margin-bottom: 12px;
+}
+
+.logo img {
+  width: 220px;
+  height: 100px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
 .tagline { color: #9dbce8; letter-spacing: 4px; }
 .line { width: 65px; border: 2px solid #5a9cff; margin: 30px auto; }
 .status {
@@ -38,7 +48,10 @@ p { color: #d0dbea; line-height: 1.8; }
 </head>
 <body>
 <div class="container">
-  <div class="logo">RS TECH</div>
+  <div class="logo">
+  <img src="assets/rs-logo.png"
+       alt="RS TECH Global Solutions Logo">
+</div>
   <div class="tagline">GLOBAL SOLUTIONS</div>
   <div class="line"></div>
   <div class="status">WEBSITE UNDER MAINTENANCE</div>
@@ -52,7 +65,9 @@ p { color: #d0dbea; line-height: 1.8; }
   <p>Thank you for your patience and support.</p>
   <div class="footer">
     RS TECH Global Solutions<br>
-    Industrial Automation | Lubrication Solutions| Industrial Supplies| Engineering Supplies| Industrial Hardware<br><br>
+    Industrial Automation | Lubrication Solutions |
+    Industrial Supplies | Engineering Supplies |
+    Industrial Hardware<br><br>
     © 2026 RS TECH Global Solutions
   </div>
 </div>
